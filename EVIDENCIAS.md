@@ -11,9 +11,9 @@
 
 | Endpoint | Métrica | Carga normal (RATE=10) | Carga alta (RATE=30) | SLO |
 |---|---|---|---|---|
-| POST /orders | Taxa de erros | 93,07% | 90,83% | até 1% |
-| GET /search/products | Duração média | 65 ms | 1,96 s | até 400 ms |
-| GET /products | Duração média | 211 ms | 816,68 ms | até 400 ms |
+| POST /orders | Taxa de erros | 90,76% | 90,83% | até 1% |
+| GET /search/products | Duração média | 63 ms | 1,96 s | até 400 ms |
+| GET /products | Duração média | 210 ms | 816,68 ms | até 400 ms |
 
 ![Thresholds, parte 1](evidencias/01-thresholds-a.png)
 
