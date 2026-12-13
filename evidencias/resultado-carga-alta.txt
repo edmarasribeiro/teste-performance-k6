@@ -1,0 +1,760 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: main.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 110 max VUs, 2m30s max duration (incl. graceful stop):
+              * compra: Up to 10 looping VUs for 2m0s over 3 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+              * navegacao: 30.00 iterations/s for 2m0s (maxVUs: 20-100, exec: navegacao, gracefulStop: 30s)
+
+
+running (0m01.0s), 010/030 VUs, 21 complete and 0 interrupted iterations
+compra      [   1% ] 01/10 VUs    0m01.0s/2m00.0s
+navegacao   [   1% ] 009/020 VUs  0m01.0s/2m0s  30.00 iters/s
+
+running (0m02.0s), 021/031 VUs, 39 complete and 0 interrupted iterations
+compra      [   2% ] 01/10 VUs    0m02.0s/2m00.0s
+navegacao   [   2% ] 020/021 VUs  0m02.0s/2m0s  30.00 iters/s
+
+running (0m03.0s), 022/039 VUs, 60 complete and 0 interrupted iterations
+compra      [   2% ] 01/10 VUs    0m03.0s/2m00.0s
+navegacao   [   2% ] 021/029 VUs  0m03.0s/2m0s  30.00 iters/s
+
+running (0m04.0s), 035/045 VUs, 72 complete and 0 interrupted iterations
+compra      [   3% ] 02/10 VUs    0m04.0s/2m00.0s
+navegacao   [   3% ] 033/035 VUs  0m04.0s/2m0s  30.00 iters/s
+
+running (0m05.0s), 041/049 VUs, 92 complete and 0 interrupted iterations
+compra      [   4% ] 02/10 VUs    0m05.0s/2m00.0s
+navegacao   [   4% ] 039/039 VUs  0m05.0s/2m0s  30.00 iters/s
+
+running (0m06.0s), 043/051 VUs, 118 complete and 0 interrupted iterations
+compra      [   5% ] 02/10 VUs    0m06.0s/2m00.0s
+navegacao   [   5% ] 041/041 VUs  0m06.0s/2m0s  30.00 iters/s
+
+running (0m07.0s), 045/056 VUs, 142 complete and 0 interrupted iterations
+compra      [   6% ] 03/10 VUs    0m07.0s/2m00.0s
+navegacao   [   6% ] 042/046 VUs  0m07.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:38-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m08.0s), 050/058 VUs, 165 complete and 0 interrupted iterations
+compra      [   7% ] 03/10 VUs    0m08.0s/2m00.0s
+navegacao   [   7% ] 047/048 VUs  0m08.0s/2m0s  30.00 iters/s
+
+running (0m09.0s), 052/064 VUs, 188 complete and 0 interrupted iterations
+compra      [   7% ] 03/10 VUs    0m09.0s/2m00.0s
+navegacao   [   7% ] 049/054 VUs  0m09.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:41-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m10.0s), 054/064 VUs, 216 complete and 0 interrupted iterations
+compra      [   8% ] 03/10 VUs    0m10.0s/2m00.0s
+navegacao   [   8% ] 051/054 VUs  0m10.0s/2m0s  30.00 iters/s
+
+running (0m11.0s), 060/068 VUs, 238 complete and 0 interrupted iterations
+compra      [   9% ] 04/10 VUs    0m11.0s/2m00.0s
+navegacao   [   9% ] 056/058 VUs  0m11.0s/2m0s  30.00 iters/s
+
+running (0m12.0s), 060/068 VUs, 268 complete and 0 interrupted iterations
+compra      [  10% ] 04/10 VUs    0m12.0s/2m00.0s
+navegacao   [  10% ] 056/058 VUs  0m12.0s/2m0s  30.00 iters/s
+
+running (0m13.0s), 062/070 VUs, 294 complete and 0 interrupted iterations
+compra      [  11% ] 04/10 VUs    0m13.0s/2m00.0s
+navegacao   [  11% ] 058/060 VUs  0m13.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:45-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m14.0s), 063/070 VUs, 324 complete and 0 interrupted iterations
+compra      [  12% ] 05/10 VUs    0m14.0s/2m00.0s
+navegacao   [  12% ] 058/060 VUs  0m14.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:46-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m15.0s), 064/071 VUs, 353 complete and 0 interrupted iterations
+compra      [  12% ] 05/10 VUs    0m15.0s/2m00.0s
+navegacao   [  12% ] 059/061 VUs  0m15.0s/2m0s  30.00 iters/s
+
+running (0m16.0s), 065/071 VUs, 383 complete and 0 interrupted iterations
+compra      [  13% ] 05/10 VUs    0m16.0s/2m00.0s
+navegacao   [  13% ] 060/061 VUs  0m16.0s/2m0s  30.00 iters/s
+
+running (0m17.0s), 067/071 VUs, 412 complete and 0 interrupted iterations
+compra      [  14% ] 06/10 VUs    0m17.0s/2m00.0s
+navegacao   [  14% ] 061/061 VUs  0m17.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:49-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m18.0s), 066/071 VUs, 444 complete and 0 interrupted iterations
+compra      [  15% ] 06/10 VUs    0m18.0s/2m00.0s
+navegacao   [  15% ] 060/061 VUs  0m18.0s/2m0s  30.00 iters/s
+
+running (0m19.0s), 067/071 VUs, 474 complete and 0 interrupted iterations
+compra      [  16% ] 06/10 VUs    0m19.0s/2m00.0s
+navegacao   [  16% ] 061/061 VUs  0m19.0s/2m0s  30.00 iters/s
+
+running (0m20.0s), 066/071 VUs, 505 complete and 0 interrupted iterations
+compra      [  17% ] 06/10 VUs    0m20.0s/2m00.0s
+navegacao   [  17% ] 060/061 VUs  0m20.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:51-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m21.0s), 068/071 VUs, 534 complete and 0 interrupted iterations
+compra      [  17% ] 07/10 VUs    0m21.0s/2m00.0s
+navegacao   [  17% ] 061/061 VUs  0m21.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:53-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m22.0s), 068/071 VUs, 565 complete and 0 interrupted iterations
+compra      [  18% ] 07/10 VUs    0m22.0s/2m00.0s
+navegacao   [  18% ] 061/061 VUs  0m22.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:54-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m23.0s), 068/071 VUs, 596 complete and 0 interrupted iterations
+compra      [  19% ] 07/10 VUs    0m23.0s/2m00.0s
+navegacao   [  19% ] 061/061 VUs  0m23.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:55-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m24.0s), 069/071 VUs, 627 complete and 0 interrupted iterations
+compra      [  20% ] 08/10 VUs    0m24.0s/2m00.0s
+navegacao   [  20% ] 061/061 VUs  0m24.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:56-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m25.0s), 068/071 VUs, 659 complete and 0 interrupted iterations
+compra      [  21% ] 08/10 VUs    0m25.0s/2m00.0s
+navegacao   [  21% ] 060/061 VUs  0m25.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:57-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m26.0s), 068/071 VUs, 690 complete and 0 interrupted iterations
+compra      [  22% ] 08/10 VUs    0m26.0s/2m00.0s
+navegacao   [  22% ] 060/061 VUs  0m26.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:03:58-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m27.0s), 069/071 VUs, 721 complete and 0 interrupted iterations
+compra      [  22% ] 09/10 VUs    0m27.0s/2m00.0s
+navegacao   [  22% ] 060/061 VUs  0m27.0s/2m0s  30.00 iters/s
+
+running (0m28.0s), 068/072 VUs, 752 complete and 0 interrupted iterations
+compra      [  23% ] 09/10 VUs    0m28.0s/2m00.0s
+navegacao   [  23% ] 059/062 VUs  0m28.0s/2m0s  30.00 iters/s
+
+running (0m29.0s), 069/072 VUs, 781 complete and 0 interrupted iterations
+compra      [  24% ] 09/10 VUs    0m29.0s/2m00.0s
+navegacao   [  24% ] 060/062 VUs  0m29.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:01-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m30.0s), 070/072 VUs, 811 complete and 0 interrupted iterations
+compra      [  25% ] 09/10 VUs    0m30.0s/2m00.0s
+navegacao   [  25% ] 061/062 VUs  0m30.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:02-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m31.0s), 071/072 VUs, 842 complete and 0 interrupted iterations
+compra      [  26% ] 10/10 VUs    0m31.0s/2m00.0s
+navegacao   [  26% ] 061/062 VUs  0m31.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:03-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m32.0s), 070/072 VUs, 875 complete and 0 interrupted iterations
+compra      [  27% ] 10/10 VUs    0m32.0s/2m00.0s
+navegacao   [  27% ] 060/062 VUs  0m32.0s/2m0s  30.00 iters/s
+
+running (0m33.0s), 070/072 VUs, 906 complete and 0 interrupted iterations
+compra      [  27% ] 10/10 VUs    0m33.0s/2m00.0s
+navegacao   [  27% ] 060/062 VUs  0m33.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:05-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:05-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m34.0s), 070/072 VUs, 937 complete and 0 interrupted iterations
+compra      [  28% ] 10/10 VUs    0m34.0s/2m00.0s
+navegacao   [  28% ] 060/062 VUs  0m34.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:06-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m35.0s), 070/072 VUs, 969 complete and 0 interrupted iterations
+compra      [  29% ] 10/10 VUs    0m35.0s/2m00.0s
+navegacao   [  29% ] 060/062 VUs  0m35.0s/2m0s  30.00 iters/s
+
+running (0m36.0s), 070/072 VUs, 1000 complete and 0 interrupted iterations
+compra      [  30% ] 10/10 VUs    0m36.0s/2m00.0s
+navegacao   [  30% ] 060/062 VUs  0m36.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:07-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:08-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m37.0s), 070/072 VUs, 1030 complete and 0 interrupted iterations
+compra      [  31% ] 10/10 VUs    0m37.0s/2m00.0s
+navegacao   [  31% ] 060/062 VUs  0m37.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:09-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m38.0s), 070/072 VUs, 1062 complete and 0 interrupted iterations
+compra      [  32% ] 10/10 VUs    0m38.0s/2m00.0s
+navegacao   [  32% ] 060/062 VUs  0m38.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:09-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:10-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m39.0s), 071/072 VUs, 1092 complete and 0 interrupted iterations
+compra      [  32% ] 10/10 VUs    0m39.0s/2m00.0s
+navegacao   [  32% ] 061/062 VUs  0m39.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:11-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m40.0s), 072/072 VUs, 1123 complete and 0 interrupted iterations
+compra      [  33% ] 10/10 VUs    0m40.0s/2m00.0s
+navegacao   [  33% ] 062/062 VUs  0m40.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:12-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m41.0s), 071/072 VUs, 1155 complete and 0 interrupted iterations
+compra      [  34% ] 10/10 VUs    0m41.0s/2m00.0s
+navegacao   [  34% ] 061/062 VUs  0m41.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:12-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:13-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m42.0s), 071/072 VUs, 1186 complete and 0 interrupted iterations
+compra      [  35% ] 10/10 VUs    0m42.0s/2m00.0s
+navegacao   [  35% ] 061/062 VUs  0m42.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:14-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m43.0s), 070/072 VUs, 1219 complete and 0 interrupted iterations
+compra      [  36% ] 10/10 VUs    0m43.0s/2m00.0s
+navegacao   [  36% ] 060/062 VUs  0m43.0s/2m0s  30.00 iters/s
+
+running (0m44.0s), 070/072 VUs, 1250 complete and 0 interrupted iterations
+compra      [  37% ] 10/10 VUs    0m44.0s/2m00.0s
+navegacao   [  37% ] 060/062 VUs  0m44.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:15-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:16-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m45.0s), 070/072 VUs, 1280 complete and 0 interrupted iterations
+compra      [  37% ] 10/10 VUs    0m45.0s/2m00.0s
+navegacao   [  37% ] 060/062 VUs  0m45.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:16-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m46.0s), 070/072 VUs, 1312 complete and 0 interrupted iterations
+compra      [  38% ] 10/10 VUs    0m46.0s/2m00.0s
+navegacao   [  38% ] 060/062 VUs  0m46.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:17-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:18-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m47.0s), 070/072 VUs, 1343 complete and 0 interrupted iterations
+compra      [  39% ] 10/10 VUs    0m47.0s/2m00.0s
+navegacao   [  39% ] 060/062 VUs  0m47.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:19-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m48.0s), 070/072 VUs, 1375 complete and 0 interrupted iterations
+compra      [  40% ] 10/10 VUs    0m48.0s/2m00.0s
+navegacao   [  40% ] 060/062 VUs  0m48.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:20-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m49.0s), 070/072 VUs, 1406 complete and 0 interrupted iterations
+compra      [  41% ] 10/10 VUs    0m49.0s/2m00.0s
+navegacao   [  41% ] 060/062 VUs  0m49.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:20-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:21-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m50.0s), 070/072 VUs, 1437 complete and 0 interrupted iterations
+compra      [  42% ] 10/10 VUs    0m50.0s/2m00.0s
+navegacao   [  42% ] 060/062 VUs  0m50.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:22-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m51.0s), 070/072 VUs, 1469 complete and 0 interrupted iterations
+compra      [  42% ] 10/10 VUs    0m51.0s/2m00.0s
+navegacao   [  42% ] 060/062 VUs  0m51.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:23-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m52.0s), 070/072 VUs, 1500 complete and 0 interrupted iterations
+compra      [  43% ] 10/10 VUs    0m52.0s/2m00.0s
+navegacao   [  43% ] 060/062 VUs  0m52.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:24-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m53.0s), 071/072 VUs, 1530 complete and 0 interrupted iterations
+compra      [  44% ] 10/10 VUs    0m53.0s/2m00.0s
+navegacao   [  44% ] 061/062 VUs  0m53.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:24-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m54.0s), 070/072 VUs, 1562 complete and 0 interrupted iterations
+compra      [  45% ] 10/10 VUs    0m54.0s/2m00.0s
+navegacao   [  45% ] 060/062 VUs  0m54.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:26-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m55.0s), 071/072 VUs, 1592 complete and 0 interrupted iterations
+compra      [  46% ] 10/10 VUs    0m55.0s/2m00.0s
+navegacao   [  46% ] 061/062 VUs  0m55.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:26-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m56.0s), 070/072 VUs, 1625 complete and 0 interrupted iterations
+compra      [  47% ] 10/10 VUs    0m56.0s/2m00.0s
+navegacao   [  47% ] 060/062 VUs  0m56.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:28-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m57.0s), 071/072 VUs, 1655 complete and 0 interrupted iterations
+compra      [  47% ] 10/10 VUs    0m57.0s/2m00.0s
+navegacao   [  47% ] 061/062 VUs  0m57.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:28-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:29-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m58.0s), 068/074 VUs, 1687 complete and 0 interrupted iterations
+compra      [  48% ] 10/10 VUs    0m58.0s/2m00.0s
+navegacao   [  48% ] 058/064 VUs  0m58.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:30-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (0m59.0s), 069/074 VUs, 1718 complete and 0 interrupted iterations
+compra      [  49% ] 10/10 VUs    0m59.0s/2m00.0s
+navegacao   [  49% ] 059/064 VUs  0m59.0s/2m0s  30.00 iters/s
+
+running (1m00.0s), 070/074 VUs, 1748 complete and 0 interrupted iterations
+compra      [  50% ] 10/10 VUs    1m00.0s/2m00.0s
+navegacao   [  50% ] 060/064 VUs  1m00.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:32-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m01.0s), 070/074 VUs, 1779 complete and 0 interrupted iterations
+compra      [  51% ] 10/10 VUs    1m01.0s/2m00.0s
+navegacao   [  51% ] 060/064 VUs  1m01.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:32-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m02.0s), 070/074 VUs, 1810 complete and 0 interrupted iterations
+compra      [  52% ] 10/10 VUs    1m02.0s/2m00.0s
+navegacao   [  52% ] 060/064 VUs  1m02.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:33-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:34-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m03.0s), 070/074 VUs, 1841 complete and 0 interrupted iterations
+compra      [  52% ] 10/10 VUs    1m03.0s/2m00.0s
+navegacao   [  52% ] 060/064 VUs  1m03.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:34-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m04.0s), 070/074 VUs, 1873 complete and 0 interrupted iterations
+compra      [  53% ] 10/10 VUs    1m04.0s/2m00.0s
+navegacao   [  53% ] 060/064 VUs  1m04.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:36-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m05.0s), 070/074 VUs, 1904 complete and 0 interrupted iterations
+compra      [  54% ] 10/10 VUs    1m05.0s/2m00.0s
+navegacao   [  54% ] 060/064 VUs  1m05.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:36-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:36-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m06.0s), 070/074 VUs, 1935 complete and 0 interrupted iterations
+compra      [  55% ] 10/10 VUs    1m06.0s/2m00.0s
+navegacao   [  55% ] 060/064 VUs  1m06.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:38-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m07.0s), 070/074 VUs, 1967 complete and 0 interrupted iterations
+compra      [  56% ] 10/10 VUs    1m07.0s/2m00.0s
+navegacao   [  56% ] 060/064 VUs  1m07.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:39-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m08.0s), 070/074 VUs, 1998 complete and 0 interrupted iterations
+compra      [  57% ] 10/10 VUs    1m08.0s/2m00.0s
+navegacao   [  57% ] 060/064 VUs  1m08.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:40-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m09.0s), 070/074 VUs, 2029 complete and 0 interrupted iterations
+compra      [  57% ] 10/10 VUs    1m09.0s/2m00.0s
+navegacao   [  57% ] 060/064 VUs  1m09.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:40-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:41-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m10.0s), 071/074 VUs, 2059 complete and 0 interrupted iterations
+compra      [  58% ] 10/10 VUs    1m10.0s/2m00.0s
+navegacao   [  58% ] 061/064 VUs  1m10.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:42-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m11.0s), 070/074 VUs, 2092 complete and 0 interrupted iterations
+compra      [  59% ] 10/10 VUs    1m11.0s/2m00.0s
+navegacao   [  59% ] 060/064 VUs  1m11.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:42-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m12.0s), 071/074 VUs, 2122 complete and 0 interrupted iterations
+compra      [  60% ] 10/10 VUs    1m12.0s/2m00.0s
+navegacao   [  60% ] 061/064 VUs  1m12.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:44-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m13.0s), 070/074 VUs, 2154 complete and 0 interrupted iterations
+compra      [  61% ] 10/10 VUs    1m13.0s/2m00.0s
+navegacao   [  61% ] 060/064 VUs  1m13.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:44-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m14.0s), 071/074 VUs, 2184 complete and 0 interrupted iterations
+compra      [  62% ] 10/10 VUs    1m14.0s/2m00.0s
+navegacao   [  62% ] 061/064 VUs  1m14.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:46-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m15.0s), 070/074 VUs, 2216 complete and 0 interrupted iterations
+compra      [  62% ] 10/10 VUs    1m15.0s/2m00.0s
+navegacao   [  62% ] 060/064 VUs  1m15.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:47-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m16.0s), 070/074 VUs, 2248 complete and 0 interrupted iterations
+compra      [  63% ] 10/10 VUs    1m16.0s/2m00.0s
+navegacao   [  63% ] 060/064 VUs  1m16.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:48-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:48-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m17.0s), 071/074 VUs, 2278 complete and 0 interrupted iterations
+compra      [  64% ] 10/10 VUs    1m17.0s/2m00.0s
+navegacao   [  64% ] 061/064 VUs  1m17.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:49-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m18.0s), 070/074 VUs, 2311 complete and 0 interrupted iterations
+compra      [  65% ] 10/10 VUs    1m18.0s/2m00.0s
+navegacao   [  65% ] 060/064 VUs  1m18.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:49-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m19.0s), 071/074 VUs, 2341 complete and 0 interrupted iterations
+compra      [  66% ] 10/10 VUs    1m19.0s/2m00.0s
+navegacao   [  66% ] 061/064 VUs  1m19.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:50-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m20.0s), 071/074 VUs, 2372 complete and 0 interrupted iterations
+compra      [  67% ] 10/10 VUs    1m20.0s/2m00.0s
+navegacao   [  67% ] 061/064 VUs  1m20.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:51-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:52-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m21.0s), 071/074 VUs, 2403 complete and 0 interrupted iterations
+compra      [  67% ] 10/10 VUs    1m21.0s/2m00.0s
+navegacao   [  67% ] 061/064 VUs  1m21.0s/2m0s  30.00 iters/s
+
+running (1m22.0s), 071/074 VUs, 2435 complete and 0 interrupted iterations
+compra      [  68% ] 10/10 VUs    1m22.0s/2m00.0s
+navegacao   [  68% ] 061/064 VUs  1m22.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:54-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:54-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m23.0s), 071/074 VUs, 2465 complete and 0 interrupted iterations
+compra      [  69% ] 10/10 VUs    1m23.0s/2m00.0s
+navegacao   [  69% ] 061/064 VUs  1m23.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:55-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m24.0s), 070/074 VUs, 2498 complete and 0 interrupted iterations
+compra      [  70% ] 10/10 VUs    1m24.0s/2m00.0s
+navegacao   [  70% ] 060/064 VUs  1m24.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:56-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:04:56-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m25.0s), 070/074 VUs, 2529 complete and 0 interrupted iterations
+compra      [  71% ] 10/10 VUs    1m25.0s/2m00.0s
+navegacao   [  71% ] 060/064 VUs  1m25.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:57-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m26.0s), 070/074 VUs, 2561 complete and 0 interrupted iterations
+compra      [  72% ] 10/10 VUs    1m26.0s/2m00.0s
+navegacao   [  72% ] 060/064 VUs  1m26.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:57-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m27.0s), 070/074 VUs, 2592 complete and 0 interrupted iterations
+compra      [  72% ] 10/10 VUs    1m27.0s/2m00.0s
+navegacao   [  72% ] 060/064 VUs  1m27.0s/2m0s  30.00 iters/s
+
+running (1m28.0s), 070/074 VUs, 2623 complete and 0 interrupted iterations
+compra      [  73% ] 10/10 VUs    1m28.0s/2m00.0s
+navegacao   [  73% ] 060/064 VUs  1m28.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:04:59-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:05:00-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m29.0s), 070/074 VUs, 2654 complete and 0 interrupted iterations
+compra      [  74% ] 10/10 VUs    1m29.0s/2m00.0s
+navegacao   [  74% ] 060/064 VUs  1m29.0s/2m0s  30.00 iters/s
+
+running (1m30.0s), 070/074 VUs, 2686 complete and 0 interrupted iterations
+compra      [  75% ] 10/10 VUs    1m30.0s/2m00.0s
+navegacao   [  75% ] 060/064 VUs  1m30.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:02-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:05:02-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m31.0s), 070/074 VUs, 2716 complete and 0 interrupted iterations
+compra      [  76% ] 10/10 VUs    1m31.0s/2m00.0s
+navegacao   [  76% ] 060/064 VUs  1m31.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:03-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m32.0s), 070/074 VUs, 2748 complete and 0 interrupted iterations
+compra      [  77% ] 10/10 VUs    1m32.0s/2m00.0s
+navegacao   [  77% ] 060/064 VUs  1m32.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:04-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m33.0s), 070/074 VUs, 2779 complete and 0 interrupted iterations
+compra      [  77% ] 10/10 VUs    1m33.0s/2m00.0s
+navegacao   [  77% ] 060/064 VUs  1m33.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:05-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m34.0s), 069/074 VUs, 2811 complete and 0 interrupted iterations
+compra      [  78% ] 09/10 VUs    1m34.0s/2m00.0s
+navegacao   [  78% ] 060/064 VUs  1m34.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:05-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m35.0s), 069/074 VUs, 2842 complete and 0 interrupted iterations
+compra      [  79% ] 09/10 VUs    1m35.0s/2m00.0s
+navegacao   [  79% ] 060/064 VUs  1m35.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:06-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m36.0s), 070/074 VUs, 2872 complete and 0 interrupted iterations
+compra      [  80% ] 09/10 VUs    1m36.0s/2m00.0s
+navegacao   [  80% ] 061/064 VUs  1m36.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:07-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:05:08-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m37.0s), 069/074 VUs, 2904 complete and 0 interrupted iterations
+compra      [  81% ] 09/10 VUs    1m37.0s/2m00.0s
+navegacao   [  81% ] 060/064 VUs  1m37.0s/2m0s  30.00 iters/s
+
+running (1m38.0s), 069/074 VUs, 2936 complete and 0 interrupted iterations
+compra      [  82% ] 09/10 VUs    1m38.0s/2m00.0s
+navegacao   [  82% ] 060/064 VUs  1m38.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:09-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:05:10-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m39.0s), 069/074 VUs, 2966 complete and 0 interrupted iterations
+compra      [  82% ] 09/10 VUs    1m39.0s/2m00.0s
+navegacao   [  82% ] 060/064 VUs  1m39.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:11-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m40.0s), 068/074 VUs, 2998 complete and 0 interrupted iterations
+compra      [  83% ] 08/10 VUs    1m40.0s/2m00.0s
+navegacao   [  83% ] 060/064 VUs  1m40.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:12-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m41.0s), 069/074 VUs, 3028 complete and 0 interrupted iterations
+compra      [  84% ] 08/10 VUs    1m41.0s/2m00.0s
+navegacao   [  84% ] 061/064 VUs  1m41.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:13-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m42.0s), 068/074 VUs, 3060 complete and 0 interrupted iterations
+compra      [  85% ] 08/10 VUs    1m42.0s/2m00.0s
+navegacao   [  85% ] 060/064 VUs  1m42.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:14-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m43.0s), 068/074 VUs, 3090 complete and 0 interrupted iterations
+compra      [  86% ] 07/10 VUs    1m43.0s/2m00.0s
+navegacao   [  86% ] 061/064 VUs  1m43.0s/2m0s  30.00 iters/s
+
+running (1m44.0s), 067/074 VUs, 3123 complete and 0 interrupted iterations
+compra      [  87% ] 07/10 VUs    1m44.0s/2m00.0s
+navegacao   [  87% ] 060/064 VUs  1m44.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:15-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+time="2026-12-13T15:05:16-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m45.0s), 068/074 VUs, 3152 complete and 0 interrupted iterations
+compra      [  87% ] 07/10 VUs    1m45.0s/2m00.0s
+navegacao   [  87% ] 061/064 VUs  1m45.0s/2m0s  30.00 iters/s
+
+running (1m46.0s), 067/074 VUs, 3185 complete and 0 interrupted iterations
+compra      [  88% ] 07/10 VUs    1m46.0s/2m00.0s
+navegacao   [  88% ] 060/064 VUs  1m46.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:17-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m47.0s), 068/074 VUs, 3214 complete and 0 interrupted iterations
+compra      [  89% ] 07/10 VUs    1m47.0s/2m00.0s
+navegacao   [  89% ] 061/064 VUs  1m47.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:19-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m48.0s), 066/074 VUs, 3246 complete and 0 interrupted iterations
+compra      [  90% ] 06/10 VUs    1m48.0s/2m00.0s
+navegacao   [  90% ] 060/064 VUs  1m48.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:20-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m49.0s), 065/074 VUs, 3277 complete and 0 interrupted iterations
+compra      [  91% ] 05/10 VUs    1m49.0s/2m00.0s
+navegacao   [  91% ] 060/064 VUs  1m49.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:21-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m50.0s), 065/074 VUs, 3308 complete and 0 interrupted iterations
+compra      [  92% ] 05/10 VUs    1m50.0s/2m00.0s
+navegacao   [  92% ] 060/064 VUs  1m50.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:22-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m51.0s), 066/074 VUs, 3338 complete and 0 interrupted iterations
+compra      [  92% ] 05/10 VUs    1m51.0s/2m00.0s
+navegacao   [  92% ] 061/064 VUs  1m51.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:23-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m52.0s), 065/074 VUs, 3369 complete and 0 interrupted iterations
+compra      [  93% ] 04/10 VUs    1m52.0s/2m00.0s
+navegacao   [  93% ] 061/064 VUs  1m52.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:24-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m53.0s), 063/074 VUs, 3401 complete and 0 interrupted iterations
+compra      [  94% ] 03/10 VUs    1m53.0s/2m00.0s
+navegacao   [  94% ] 060/064 VUs  1m53.0s/2m0s  30.00 iters/s
+
+running (1m54.0s), 063/074 VUs, 3432 complete and 0 interrupted iterations
+compra      [  95% ] 03/10 VUs    1m54.0s/2m00.0s
+navegacao   [  95% ] 060/064 VUs  1m54.0s/2m0s  30.00 iters/s
+
+running (1m55.0s), 063/074 VUs, 3462 complete and 0 interrupted iterations
+compra      [  96% ] 03/10 VUs    1m55.0s/2m00.0s
+navegacao   [  96% ] 060/064 VUs  1m55.0s/2m0s  30.00 iters/s
+
+running (1m56.0s), 063/074 VUs, 3492 complete and 0 interrupted iterations
+compra      [  97% ] 03/10 VUs    1m56.0s/2m00.0s
+navegacao   [  97% ] 060/064 VUs  1m56.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:28-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m57.0s), 063/074 VUs, 3522 complete and 0 interrupted iterations
+compra      [  97% ] 03/10 VUs    1m57.0s/2m00.0s
+navegacao   [  97% ] 060/064 VUs  1m57.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:29-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (1m58.0s), 062/074 VUs, 3553 complete and 0 interrupted iterations
+compra      [  98% ] 02/10 VUs    1m58.0s/2m00.0s
+navegacao   [  98% ] 060/064 VUs  1m58.0s/2m0s  30.00 iters/s
+
+running (1m59.0s), 062/074 VUs, 3584 complete and 0 interrupted iterations
+compra      [  99% ] 02/10 VUs    1m59.0s/2m00.0s
+navegacao   [  99% ] 060/064 VUs  1m59.0s/2m0s  30.00 iters/s
+
+running (2m00.0s), 062/074 VUs, 3614 complete and 0 interrupted iterations
+compra      [ 100% ] 02/10 VUs    2m00.0s/2m00.0s
+navegacao   [ 100% ] 060/064 VUs  2m00.0s/2m0s  30.00 iters/s
+time="2026-12-13T15:05:32-03:00" level=info msg="pedido falhou: status=503 body={\"error\":\"Falha temporária ao processar a solicitação\"}" source=console
+
+running (2m01.0s), 034/074 VUs, 3643 complete and 0 interrupted iterations
+compra    ↓ [ 100% ] 02/10 VUs    2m0s 
+navegacao ↓ [ 100% ] 061/064 VUs  2m0s  30.00 iters/s
+
+running (2m02.0s), 003/074 VUs, 3674 complete and 0 interrupted iterations
+compra    ↓ [ 100% ] 02/10 VUs    2m0s 
+navegacao ↓ [ 100% ] 061/064 VUs  2m0s  30.00 iters/s
+
+running (2m03.0s), 001/074 VUs, 3676 complete and 0 interrupted iterations
+compra    ↓ [ 100% ] 02/10 VUs    2m0s 
+navegacao ✓ [ 100% ] 000/064 VUs  2m0s  30.00 iters/s
+
+running (2m04.0s), 001/074 VUs, 3676 complete and 0 interrupted iterations
+compra    ↓ [ 100% ] 02/10 VUs    2m0s 
+navegacao ✓ [ 100% ] 000/064 VUs  2m0s  30.00 iters/s
+
+running (2m05.0s), 001/074 VUs, 3676 complete and 0 interrupted iterations
+compra    ↓ [ 100% ] 02/10 VUs    2m0s 
+navegacao ✓ [ 100% ] 000/064 VUs  2m0s  30.00 iters/s
+
+running (2m06.0s), 001/074 VUs, 3676 complete and 0 interrupted iterations
+compra    ↓ [ 100% ] 02/10 VUs    2m0s 
+navegacao ✓ [ 100% ] 000/064 VUs  2m0s  30.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    http_req_duration{name:busca}
+    ✗ 'avg<400' avg=1.96s
+
+    http_req_duration{name:cadastro}
+    ✓ 'avg<400' avg=26.67ms
+
+    http_req_duration{name:carrinho}
+    ✓ 'avg<400' avg=2.99ms
+
+    http_req_duration{name:categorias}
+    ✓ 'avg<400' avg=973.72µs
+
+    http_req_duration{name:estoque}
+    ✓ 'avg<400' avg=776.7µs
+
+    http_req_duration{name:lista}
+    ✗ 'avg<400' avg=816.68ms
+
+    http_req_duration{name:login}
+    ✓ 'avg<400' avg=23.82ms
+
+    http_req_duration{name:pedido}
+    ✓ 'avg<400' avg=58.31ms
+
+    http_req_duration{name:perfil}
+    ✓ 'avg<400' avg=1.26ms
+
+    http_req_duration{name:produto}
+    ✓ 'avg<400' avg=1.34ms
+
+    http_req_failed{name:busca}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:cadastro}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:carrinho}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:categorias}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:estoque}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:lista}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:login}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:pedido}
+    ✗ 'rate<0.01' rate=90.83%
+
+    http_req_failed{name:perfil}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{name:produto}
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 11391  89.828629/s
+    checks_succeeded...: 99.04% 11282 out of 11391
+    checks_failed......: 0.95%  109 out of 11391
+
+    ✓ cadastro retornou 201
+    ✓ busca retornou 200
+    ✓ categorias retornou 200
+    ✓ estoque retornou 200
+    ✓ login retornou 200
+    ✓ lista retornou 200
+    ✓ produto retornou 200
+    ✓ carrinho retornou 201
+    ✗ pedido retornou 201
+      ↳  9% — ✓ 11 / ✗ 109
+
+    CUSTOM
+    pedidos_criados................: 11     0.086745/s
+    tempo_checkout.................: avg=58.31ms  min=50.72ms  med=56.78ms  max=104ms    p(90)=65.79ms  p(95)=69.12ms 
+
+    HTTP
+    http_req_duration..............: avg=617.2ms  min=0s       med=797.9µs  max=2.5s     p(90)=2s       p(95)=2.01s   
+      { expected_response:true }...: avg=622.55ms min=0s       med=789.9µs  max=2.5s     p(90)=2s       p(95)=2.01s   
+      { name:busca }...............: avg=1.96s    min=53.02ms  med=2s       max=2.1s     p(90)=2.01s    p(95)=2.01s   
+      { name:cadastro }............: avg=26.67ms  min=21.89ms  med=25.13ms  max=105.48ms p(90)=29.64ms  p(95)=34.25ms 
+      { name:carrinho }............: avg=2.99ms   min=575.7µs  med=1.54ms   max=24.25ms  p(90)=3.94ms   p(95)=15.58ms 
+      { name:categorias }..........: avg=973.72µs min=0s       med=528.8µs  max=43.11ms  p(90)=1.11ms   p(95)=1.31ms  
+      { name:estoque }.............: avg=776.7µs  min=0s       med=699.8µs  max=43.19ms  p(90)=871.28µs p(95)=1.05ms  
+      { name:lista }...............: avg=816.68ms min=201.91ms med=807.12ms max=2.5s     p(90)=814.24ms p(95)=816.01ms
+      { name:login }...............: avg=23.82ms  min=21.03ms  med=22.9ms   max=54.22ms  p(90)=26.19ms  p(95)=27.39ms 
+      { name:pedido }..............: avg=58.31ms  min=50.72ms  med=56.78ms  max=104ms    p(90)=65.79ms  p(95)=69.12ms 
+      { name:perfil }..............: avg=1.26ms   min=520µs    med=1.23ms   max=3.5ms    p(90)=1.64ms   p(95)=1.74ms  
+      { name:produto }.............: avg=1.34ms   min=0s       med=794.15µs max=25.31ms  p(90)=2.27ms   p(95)=3.5ms   
+    http_req_failed................: 0.94%  109 out of 11511
+      { name:busca }...............: 0.00%  0 out of 3557
+      { name:cadastro }............: 0.00%  0 out of 120
+      { name:carrinho }............: 0.00%  0 out of 120
+      { name:categorias }..........: 0.00%  0 out of 3557
+      { name:estoque }.............: 0.00%  0 out of 3557
+      { name:lista }...............: 0.00%  0 out of 120
+      { name:login }...............: 0.00%  0 out of 120
+      { name:pedido }..............: 90.83% 109 out of 120
+      { name:perfil }..............: 0.00%  0 out of 120
+      { name:produto }.............: 0.00%  0 out of 120
+    http_reqs......................: 11511  90.77494/s
+
+    EXECUTION
+    dropped_iterations.............: 44     0.346981/s
+    iteration_duration.............: avg=2.16s    min=54.64ms  med=2s       max=9.61s    p(90)=2.02s    p(95)=2.02s   
+    iterations.....................: 3677   28.996565/s
+    vus............................: 1      min=1            max=71
+    vus_max........................: 74     min=30           max=74
+
+    NETWORK
+    data_received..................: 22 MB  171 kB/s
+    data_sent......................: 1.1 MB 8.8 kB/s
+
+
+
+
+running (2m06.8s), 000/074 VUs, 3677 complete and 0 interrupted iterations
+compra    ✓ [ 100% ] 00/10 VUs    2m0s 
+navegacao ✓ [ 100% ] 000/064 VUs  2m0s  30.00 iters/s
+time="2026-12-13T15:05:38-03:00" level=error msg="thresholds on metrics 'http_req_duration{name:busca}, http_req_duration{name:lista}, http_req_failed{name:pedido}' have been crossed"
