@@ -45,9 +45,6 @@ teste-performance-k6/
 | Modularização | Projeto por completo | Separado em config, utils, tests, data e main.js |
 
 ## Problemas encontrados
-| Endpoint | Problema | Medido | SLO | Quando aparece |
-|---|---|---|---|---|
-## Problemas encontrados
 Execução: `k6 run -e RATE=30 main.js`
 
 | Endpoint | Problema | Medido | SLO | Quando aparece |
