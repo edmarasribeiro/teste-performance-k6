@@ -1,7 +1,7 @@
 # Teste de performance com K6 - API de eCommerce
 
 ## Objetivo
-Os testes realizados no projeto têm como objetivo validar o fluxo de navegação dos usuários em uma API de eCommerce. Foram realizados testes de carga, estresse e performance. A meta é que cada endpoint responda em até 400ms em média, com no máximo 1% de erro.
+Os testes têm como objetivo validar o desempenho dos fluxos de compra e navegação de uma API de eCommerce. Foram executados testes de performance com carga normal e com carga aumentada (RATE=30). A meta é que cada endpoint responda em até 400ms em média, com no máximo 1% de erro.
 
 
 ## Como executar
