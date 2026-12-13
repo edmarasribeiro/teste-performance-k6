@@ -1,13 +1,10 @@
-import http from 'k6/http';
-import { fail } from 'k6';
-import { BASE_URL, thresholds } from './config/config.js';
 import compra from './tests/compra.js';
 export { navegacao } from './tests/navegacao.js';
 export default compra;
 
 export const options = {
     scenarios: {
-    // Modelo FECHADO: você controla a quantidade de usuários
+    // Modelo FECHADO - Controle de quantidade de usuários
     compra: {
       executor: 'ramping-vus',
       stages: [
@@ -16,7 +13,7 @@ export const options = {
         { duration: '30s', target: 0 },  // ramp-down
       ],
     },
-    // Modelo ABERTO: você controla o throughput
+    // Modelo ABERTO: Controle de throughput
     navegacao: {
       executor: 'constant-arrival-rate',
       rate: Number(__ENV.RATE || 10), // 10 iterações por segundo

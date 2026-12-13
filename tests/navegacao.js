@@ -13,7 +13,7 @@ export function navegacao() {
   const categorias = http.get(`${BASE_URL}/categories`, { tags: { name: 'categorias' } });
   check(categorias, { 'categorias retornou 200': (r) => r.status === 200 });
 
-  // DESAFIO: consulte o estoque (GET /products/{id}/stock), com tag 'estoque' e check
+  
   const estoque = http.get(`${BASE_URL}/products/${id}/stock`, { tags: { name: 'estoque' } });
   check(estoque, { 'estoque retornou 200': (r) => r.status === 200 });
 

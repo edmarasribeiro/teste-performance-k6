@@ -8,7 +8,7 @@ import { tempoCheckout, pedidosCriados } from '../utils/metricas.js';
     export default function () {
       const params = { headers: { 'Content-Type': 'application/json' } };
     
-      // Dados dinâmicos: um e-mail diferente a cada execução
+      // Dados dinâmicos - e-mail diferente a cada execução
       const usuario = {
         name: 'Cliente Teste',
         email: `cliente_${__VU}_${__ITER}_${Date.now()}@teste.com`,
@@ -26,17 +26,17 @@ import { tempoCheckout, pedidosCriados } from '../utils/metricas.js';
       password: usuario.password,
       }), { ...params, tags: { name: 'login' } });
     
-        // Reaproveitamento de dados: guardamos o token do login
+        // Reaproveitamento de dados - onde é guardado o token do login
       const token = login.json('token');
       sleep(1);
     
-      // 3. Consultar meu usuário (rota protegida)
+      // 3. Consulta meu usuário 
       const perfil = http.get(`${BASE_URL}/auth/me`, {
         headers: { Authorization: `Bearer ${token}` },
         tags: { name: 'perfil' },
       });
     
-      // DESAFIO A: crie um check para o login (qual status você espera?)
+      // Verificação de login
         check(login, {
         'login retornou 200': (r) => r.status === 200,
       });
@@ -52,18 +52,18 @@ import { tempoCheckout, pedidosCriados } from '../utils/metricas.js';
         },
       };
     
-      // 4. Listar produtos (já feito, use como modelo)
+      // 4. Lista produtos 
       const lista = http.get(`${BASE_URL}/products`, { tags: { name: 'lista' } });
       check(lista, { 'lista retornou 200': (r) => r.status === 200 });
       sleep(1);
     
-      // DESAFIO C: ver o produto sorteado (GET /products/{id}) + check + sleep
+      // 5. Consulta produto específico 
       const produto = http.get(`${BASE_URL}/products/${compra.productId}`, { tags: { name: 'produto' } });
       check(produto, { 'produto retornou 200': (r) => r.status === 200 });
       sleep(1);
     
     
-      // DESAFIO D: colocar no carrinho (POST /cart/items) + check + sleep
+      // 6.Coloca no carrinho o produto e faz a verificação
       const carrinho = http.post(`${BASE_URL}/cart/items`, JSON.stringify({
         productId: compra.productId,
         quantity: compra.quantity,
@@ -71,7 +71,7 @@ import { tempoCheckout, pedidosCriados } from '../utils/metricas.js';
       check(carrinho, { 'carrinho retornou 201': (r) => r.status === 201 });
       sleep(1);
     
-      // DESAFIO E: finalizar o pedido (POST /orders) + check
+      // 7. Finaliza o pedido 
       const pedido = http.post(`${BASE_URL}/orders`, null, { ...auth, tags: { name: 'pedido' } });
       check(pedido, { 'pedido retornou 201': (r) => r.status === 201 });
       if (pedido.status !== 201) {
